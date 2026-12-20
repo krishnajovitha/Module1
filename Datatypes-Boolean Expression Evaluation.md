@@ -33,15 +33,10 @@ print("c:", c)
 print("d:", d)
 ```
 ## Output
-```
-a is False
 
-b is True
+<img width="1352" height="630" alt="{DFF0921F-927D-4B12-829A-E5DBE3BB8408}" src="https://github.com/user-attachments/assets/be0ed0cd-c5d5-46a9-b753-c3f8391f9400" />
 
-c: 2
 
-d: 9
-```
 ## Result
 
 Thus, the Python program to evaluate boolean expressions was executed successfully, and the output was verified
