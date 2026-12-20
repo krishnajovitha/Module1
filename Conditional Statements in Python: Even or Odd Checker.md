@@ -21,14 +21,12 @@ else:
 ```    
 ## Output
 
-```
-RUN 1:
-Enter a number: 12
-Even
-RUN 2:
-Enter a number: 3
-Odd
-```
+<img width="1297" height="321" alt="{23E3F425-B54A-4A78-ABD6-1603799B5DAE}" src="https://github.com/user-attachments/assets/29701123-0952-4adb-8590-453b51cd0b87" />
+
+
+<img width="1464" height="374" alt="{2D3CCE78-E78A-4B01-84EF-FB6D99F22690}" src="https://github.com/user-attachments/assets/eb72d51e-9fff-45cd-ad2d-2c134c361524" />
+
+
 ## Result
 
 Thus, the Python program to find whether a given number is even or odd using conditional statements has been executed successfully. The desired output was obtained and verified.
